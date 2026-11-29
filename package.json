@@ -1,5 +1,5 @@
 {
-  "name": "crud_typescript",
+  "name": "node-ts-postgres-api",
   "version": "1.0.0",
   "description": "Projeto prático de CRUD com Node.js, TypeScript e PostgreSQL",
   "main": "index.js",
