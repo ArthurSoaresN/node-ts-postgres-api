@@ -1,0 +1,19 @@
+{
+  "name": "crud_typescript",
+  "version": "1.0.0",
+  "description": "Projeto prático de CRUD com Node.js, TypeScript e PostgreSQL",
+  "main": "index.js",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
