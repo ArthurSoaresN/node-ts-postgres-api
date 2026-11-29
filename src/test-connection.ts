@@ -17,7 +17,7 @@ async function testConnection() {
 
         // Exibe o horário retornado pela primeira linha da consulta.
         // O ? evita um erro caso nenhuma linha seja encontrada.
-        console.log('Horário:', result.rows[0]?.server_time);
+        console.log('Horário:', result.rows[0]?.server_time.toLocaleString('pt-BR'));
     } catch (error) {
         // Este bloco é executado caso ocorra algum erro na consulta ou conexão.
         console.error('Erro ao conectar ao PostgreSQL:', error);
