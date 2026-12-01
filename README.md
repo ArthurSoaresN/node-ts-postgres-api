@@ -54,7 +54,7 @@ npx tsx src/test-connection.ts
 
 - [x] Setup Node.js + TypeScript (`strict`, ES Modules) e conexão com PostgreSQL (`Pool`)
 - [x] Modelagem das tabelas (`users` e `tasks`) e tipagem das entidades
-- [ ] Camada de serviços com CRUD em SQL parametrizado
+- [x] Camada de serviços com CRUD em SQL parametrizado
 - [ ] API REST com Express e status HTTP adequados
 - [ ] Configuração de CORS e padronização de respostas para front-end
 - [ ] Entidade adicional (`products`)
