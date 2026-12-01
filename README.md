@@ -53,7 +53,7 @@ npx tsx src/test-connection.ts
 ## Etapas
 
 - [x] Setup Node.js + TypeScript (`strict`, ES Modules) e conexão com PostgreSQL (`Pool`)
-- [ ] Modelagem das tabelas (`users` e `tasks`) e tipagem das entidades
+- [x] Modelagem das tabelas (`users` e `tasks`) e tipagem das entidades
 - [ ] Camada de serviços com CRUD em SQL parametrizado
 - [ ] API REST com Express e status HTTP adequados
 - [ ] Configuração de CORS e padronização de respostas para front-end
