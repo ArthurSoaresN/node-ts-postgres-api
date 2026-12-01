@@ -58,3 +58,4 @@ npx tsx src/test-connection.ts
 - [ ] API REST com Express e status HTTP adequados
 - [ ] Configuração de CORS e padronização de respostas para front-end
 - [ ] Entidade adicional (`products`)
+- [ ] Migrations de banco de dados (evolução versionada do schema)
