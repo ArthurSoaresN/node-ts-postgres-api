@@ -4,6 +4,7 @@
   "description": "Projeto prático de CRUD com Node.js, TypeScript e PostgreSQL",
   "main": "index.js",
   "scripts": {
+    "dev": "tsx watch src/server.ts",
     "typecheck": "tsc --noEmit",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -12,6 +13,7 @@
   "license": "ISC",
   "type": "module",
   "devDependencies": {
+    "@types/express": "^5.0.6",
     "@types/node": "^26.6.11",
     "@types/pg": "^8.23.1",
     "tsx": "^4.23.15",
@@ -19,6 +21,7 @@
   },
   "dependencies": {
     "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "pg": "^8.23.1"
   }
 }
