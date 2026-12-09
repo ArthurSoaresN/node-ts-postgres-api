@@ -1,11 +1,14 @@
-// Carrega as variáveis do arquivo .env em process.env. Este import executa o módulo
-// mesmo sem receber um valor dele.
+// Carrega as variáveis do arquivo .env em process.env.
+// Este import executa o módulo mesmo sem receber um valor dele.
 import 'dotenv/config';
+
 // Importa a biblioteca Express para criar e configurar a API.
 import express from 'express';
+import { userRoutes } from './routes/userRoutes';
 
 // Cria a aplicação que receberá as configurações, rotas e requisições HTTP.
 const app = express();
+
 // Lê PORT das variáveis de ambiente e converte o texto para número.
 // Se o resultado for falsy (por exemplo, se PORT não estiver definido), usa 3000.
 const PORT = Number(process.env.PORT) || 3000;
@@ -24,6 +27,9 @@ app.get('/health', (_req, res) => {
         message: 'API node-ts-postgres-api rodando',
     });
 });
+
+// Registra as rotas relacionadas a usuários.
+app.use('/users', userRoutes);
 
 // Começa a escutar requisições na porta configurada. O callback é executado quando
 // o servidor estiver iniciado.
