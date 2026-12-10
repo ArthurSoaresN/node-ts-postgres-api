@@ -5,6 +5,7 @@ import 'dotenv/config';
 // Importa a biblioteca Express para criar e configurar a API.
 import express from 'express';
 import { userRoutes } from './routes/userRoutes';
+import { taskRoutes } from './routes/taskRoutes';
 
 // Cria a aplicação que receberá as configurações, rotas e requisições HTTP.
 const app = express();
@@ -30,6 +31,8 @@ app.get('/health', (_req, res) => {
 
 // Registra as rotas relacionadas a usuários.
 app.use('/users', userRoutes);
+
+app.use('/tasks', taskRoutes);
 
 // Começa a escutar requisições na porta configurada. O callback é executado quando
 // o servidor estiver iniciado.
