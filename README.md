@@ -56,6 +56,6 @@ npx tsx src/test-connection.ts
 - [x] Modelagem das tabelas (`users` e `tasks`) e tipagem das entidades
 - [x] Camada de serviços com CRUD em SQL parametrizado
 - [x] API REST com Express e status HTTP adequados
-- [ ] Configuração de CORS e padronização de respostas para front-end
+- [x] Configuração de CORS e padronização de respostas para front-end
 - [ ] Entidade adicional (`products`)
 - [ ] Migrations de banco de dados (evolução versionada do schema)
